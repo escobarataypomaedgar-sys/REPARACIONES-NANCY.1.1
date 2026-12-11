@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reparaciones de Motos Nancy. Repuestos, lubricantes y taller en Jr. Tacna y C1, Orcotuna.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Reparaciones de Motos Nancy</title>
+  <link rel="icon" href="imagenes/logo-nancy.jpg?v=logo1" type="image/jpeg">
+  <link rel="apple-touch-icon" href="imagenes/logo-nancy.jpg?v=logo1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=admin8">
+</head>
+<body>
+  <a class="saltar" href="#contacto" data-scroll>Saltar al formulario</a>
+
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor encabezado-interno">
+      <a class="logo" href="#inicio" data-scroll>
+        <span class="logo-marca">
+          <img class="logo-svg" src="imagenes/logo-nancy.jpg" alt="" width="64" height="64">
+        </span>
+        <span class="logo-texto">
+          <span class="logo-nombre">Reparaciones de Motos <span>Nancy</span></span>
+        </span>
+      </a>
+
+      <form class="buscador" id="form-busqueda" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="buscador" type="search" placeholder="Buscar moto, repuesto o reparación…" autocomplete="off" aria-label="Buscar repuestos y servicios">
+      </form>
+
+      <div class="barra-acciones">
+        <a class="btn btn-whatsapp" href="https://wa.me/51950986100?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 950 986 100">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 10.2c.2 1.6 1.8 3.2 3.4 3.6l1.1-.7c.2-.1.4 0 .5.2l.8 1.4c.1.2 0 .5-.2.6-1 .5-2.2.2-3.6-1.1-1.3-1.4-1.6-2.6-1.1-3.6.1-.2.4-.3.6-.2l1.4.8c.2.1.3.3.2.5l-.1.5z"/></svg>
+          <span class="btn-texto">WhatsApp</span>
+        </a>
+        <a class="btn btn-whatsapp btn-whatsapp-sec" href="https://wa.me/51945326240?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp 945 326 240">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M9 10.2c.2 1.6 1.8 3.2 3.4 3.6l1.1-.7c.2-.1.4 0 .5.2l.8 1.4c.1.2 0 .5-.2.6-1 .5-2.2.2-3.6-1.1-1.3-1.4-1.6-2.6-1.1-3.6.1-.2.4-.3.6-.2l1.4.8c.2.1.3.3.2.5l-.1.5z"/></svg>
+          <span class="btn-texto">WhatsApp</span>
+        </a>
+        <button class="btn btn-borde btn-pedido" id="btn-pedido" type="button" aria-haspopup="dialog" aria-controls="pedido">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>
+          <span class="btn-texto">Pedido</span>
+          <span class="pedido-badge" id="pedido-cantidad" hidden>0</span>
+        </button>
+        <button class="btn-menu" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+    <div class="contenedor barra-nav">
+      <nav class="menu" id="menu-principal" aria-label="Principal">
+        <a href="#inicio" data-scroll>Inicio</a>
+        <a href="#catalogo" data-scroll>Catálogo</a>
+        <a href="#servicios" data-scroll>Servicios</a>
+        <a href="#tiendas" data-scroll>Tiendas</a>
+        <a href="#envios" data-scroll>Envíos y pagos</a>
+        <a href="#preguntas" data-scroll>Preguntas</a>
+        <a href="#nosotros" data-scroll>Nosotros</a>
+        <a href="#contacto" data-scroll>Contacto</a>
+        <a class="menu-extra" href="https://wa.me/51950986100?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">WhatsApp 950 986 100</a>
+        <a class="menu-extra" href="https://wa.me/51945326240?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">WhatsApp 945 326 240</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="contenedor hero-contenido">
+        <p class="hero-pill"><span></span> Dos tiendas · Orcotuna</p>
+        <h1>Repuestos y reparación<br>de motos en <span>Orcotuna</span></h1>
+        <p class="hero-descripcion">
+          Repuestos, lubricantes, accesorios y taller en Jr. Tacna y en C1.
+          Si no sabes el nombre de la pieza, mándanos una foto por WhatsApp.
+        </p>
+        <div class="hero-acciones">
+          <a class="btn btn-rojo" href="#catalogo" data-scroll>Ver catálogo</a>
+          <a class="btn btn-whatsapp btn-whatsapp-hero" href="https://wa.me/51950986100?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/></svg>
+            Pedir por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="confianza" aria-label="Por qué el taller">
+      <div class="contenedor confianza-grid">
+        <article>
+          <strong>Dos tiendas</strong>
+          <p>Jr. Tacna y C1, en Orcotuna. Retiras el repuesto el mismo día si hay stock.</p>
+        </article>
+        <article>
+          <strong>Repuestos y taller</strong>
+          <p>Vendemos la pieza y también la instalamos: aceite, frenos, motor y eléctrico.</p>
+        </article>
+        <article>
+          <strong>Te asesoramos</strong>
+          <p>¿No sabes qué pieza es? Mándanos la foto con la marca y la cilindrada.</p>
+        </article>
+        <article>
+          <strong>Stock en tienda</strong>
+          <p>Antes de venir, escríbenos y te confirmamos si lo tenemos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="catalogo" id="destacados">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">Lo más pedido</p>
+          <h2>Destacados</h2>
+        </div>
+        <div class="catalogo-grid" id="destacados-grid"></div>
+      </div>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+      <div class="contenedor">
+        <div class="seccion-encabezado seccion-fila">
+          <div>
+            <p class="etiqueta">Repuestos y taller</p>
+            <h2>Catálogo</h2>
+            <p>El precio se confirma en tienda o por WhatsApp, porque depende del modelo de tu moto.</p>
+          </div>
+          <label class="orden">
+            Ordenar por
+            <select id="orden-catalogo">
+              <option value="destacado">Destacados</option>
+              <option value="nombre">Nombre</option>
+              <option value="categoria">Categoría</option>
+            </select>
+          </label>
+        </div>
+        <div class="filtros" id="filtros-catalogo">
+          <button class="filtro activo" type="button" data-cat="Todos">Todos</button>
+          <button class="filtro" type="button" data-cat="Repuestos">Repuestos</button>
+          <button class="filtro" type="button" data-cat="Lubricantes">Lubricantes</button>
+          <button class="filtro" type="button" data-cat="Accesorios">Accesorios</button>
+          <button class="filtro" type="button" data-cat="Indumentaria">Indumentaria</button>
+          <button class="filtro" type="button" data-cat="Taller">Taller</button>
+        </div>
+        <p class="sin-resultados" id="sin-catalogo" hidden>No encontramos eso en el catálogo. Escríbenos la marca, el modelo y una foto.</p>
+        <div class="catalogo-grid" id="catalogo-grid"></div>
+      </div>
+    </section>
+
+    <section class="guias" id="guias">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">Antes de comprar</p>
+          <h2>Guías por moto</h2>
+          <p>Qué conviene decirnos según lo que manejas.</p>
+        </div>
+        <div class="guias-grid">
+          <article>
+            <h3>Moto lineal</h3>
+            <p>Para cilindro, cabezal o empaques indica la cilindrada, el año y si es varillero. Con eso evitamos una pieza que no calza.</p>
+          </article>
+          <article>
+            <h3>Mototaxi</h3>
+            <p>Frenos, cadena y aceite se gastan más rápido. Si traes la moto al taller, revisamos esos tres puntos juntos.</p>
+          </article>
+          <article>
+            <h3>Scooter</h3>
+            <p>Pregunta por banda, rodillos, filtro de aire y aceite de transmisión. No uses el mismo aceite que en una moto con cadena.</p>
+          </article>
+          <article>
+            <h3>Deportiva</h3>
+            <p>La viscosidad del aceite y el compuesto de las pastillas salen del manual, no del precio más bajo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="categorias" id="categorias">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">El catálogo</p>
+          <h2>Qué encuentras en cada categoría</h2>
+        </div>
+        <div class="categorias-grid">
+          <article>
+            <h3>Repuestos</h3>
+            <p>Bujías, filtros, pastillas, cables, baterías, llantas, kit de arrastre y empaques para el uso diario.</p>
+          </article>
+          <article>
+            <h3>Lubricantes</h3>
+            <p>Aceite 4T en 15W-50 y 20W-50, más líquido de frenos. La viscosidad correcta es la del manual de tu moto.</p>
+          </article>
+          <article>
+            <h3>Accesorios</h3>
+            <p>Faros, espejos, puños y soportes. El color y la medida se confirman antes de apartarlo.</p>
+          </article>
+          <article>
+            <h3>Indumentaria</h3>
+            <p>Cascos y guantes. La talla cambia de un modelo a otro: consúltala por WhatsApp antes de venir.</p>
+          </article>
+          <article>
+            <h3>Taller</h3>
+            <p>Mantenimiento, aceite, motor, eléctrico, frenos y diagnóstico. Te explicamos el trabajo antes de hacerlo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tiendas" id="tiendas">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">Ven a la tienda</p>
+          <h2>Nuestras tiendas en Orcotuna</h2>
+          <p>Si llegas y no nos ubicas, escribe por WhatsApp y te guiamos.</p>
+        </div>
+        <div class="tiendas-grid">
+          <article>
+            <iframe title="Mapa de la tienda Jr. Tacna" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-11.972316,-75.306281&amp;z=16&amp;output=embed"></iframe>
+            <h3>Tienda Jr. Tacna</h3>
+            <p>Jr. Tacna, Orcotuna 12504</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=-11.972316,-75.306281" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+          </article>
+          <article>
+            <iframe title="Mapa de la tienda C1" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-11.966838,-75.310684&amp;z=16&amp;output=embed"></iframe>
+            <h3>Tienda C1</h3>
+            <p>C1, Orcotuna 12504</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=-11.966838,-75.310684" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="foto" id="foto">
+      <div class="contenedor foto-caja">
+        <div>
+          <p class="etiqueta">WhatsApp</p>
+          <h2>Mándanos la foto del repuesto</h2>
+          <p>No necesitas el nombre técnico. Manda la foto de la pieza, la marca, el modelo y la cilindrada. Te decimos si la tenemos y en cuál de las dos tiendas.</p>
+        </div>
+        <a class="btn btn-whatsapp" href="https://wa.me/51950986100?text=Hola%2C%20te%20mando%20la%20foto%20del%20repuesto%20de%20mi%20moto." target="_blank" rel="noopener noreferrer">Enviar foto al 950 986 100</a>
+      </div>
+    </section>
+
+    <section class="envios" id="envios">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">Para llevarlo</p>
+          <h2>Envíos, pagos y garantía</h2>
+        </div>
+        <div class="envios-grid">
+          <article>
+            <h3>Envíos</h3>
+            <p>En Orcotuna retiras en Jr. Tacna o en C1. Si lo necesitas en otra ciudad, lo despachamos por agencia y te cotizamos el flete por WhatsApp antes de enviarlo.</p>
+          </article>
+          <article>
+            <h3>Medios de pago</h3>
+            <ul>
+              <li>Efectivo</li>
+              <li>Yape</li>
+              <li>Plin</li>
+            </ul>
+            <p>Si quieres pagar con tarjeta, pregúntalo en tienda antes de apartar el repuesto.</p>
+          </article>
+          <article>
+            <h3>Garantía y cambios</h3>
+            <p>Si una pieza sale con falla, escribe por WhatsApp con una foto o un video. En el taller te explicamos el trabajo antes de reparar la moto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="preguntas" id="preguntas">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">Dudas</p>
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="acordeon">
+          <details>
+            <summary>¿Dónde están y a qué hora atienden?</summary>
+            <p>Tienda Jr. Tacna y tienda C1, ambas en Orcotuna 12504. Horario de lunes a sábado, de 8:30 a 18:00.</p>
+          </details>
+          <details>
+            <summary>¿Solo venden repuestos o también reparan?</summary>
+            <p>Las dos cosas. Puedes llevarte la pieza o dejar la moto para mantenimiento, diagnóstico, frenos, eléctrico o motor.</p>
+          </details>
+          <details>
+            <summary>¿Cómo sé si tienen la pieza?</summary>
+            <p>Escríbenos por WhatsApp el nombre del repuesto o una foto. Te confirmamos si está en Jr. Tacna, en C1 o si hay que pedirlo.</p>
+          </details>
+          <details>
+            <summary>¿Puedo mandar una foto si no sé el nombre?</summary>
+            <p>Sí. Con la foto, la marca, el modelo y la cilindrada identificamos la pieza antes de que vengas.</p>
+          </details>
+          <details>
+            <summary>¿Hacen envíos fuera de Orcotuna?</summary>
+            <p>Sí, por agencia. El costo depende del destino y del peso, así que lo cotizamos antes de despachar.</p>
+          </details>
+          <details>
+            <summary>¿Cómo pago?</summary>
+            <p>En tienda puedes pagar en efectivo, Yape o Plin. El pedido armado en esta página se confirma por WhatsApp: todavía no se cobra en línea.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="nosotros" id="nosotros">
+      <div class="contenedor nosotros-caja">
+        <div>
+          <p class="etiqueta">El taller</p>
+          <h2>Nosotros</h2>
+          <p>Reparaciones de Motos Nancy atiende en Orcotuna a quien necesita un repuesto y a quien necesita que la moto vuelva a caminar.</p>
+          <p>En Jr. Tacna y en C1 encuentras piezas de uso diario, lubricantes y accesorios. Si la falla no se resuelve cambiando una pieza, el taller la revisa y te dice qué hay que hacer antes de empezar.</p>
+          <p>Trabajamos con motos lineales, scooters, deportivas y mototaxis. Si tu modelo no aparece en el catálogo, igual consúltanos: no todo lo que hay en tienda está publicado aquí.</p>
+        </div>
+        <ul class="marcas">
+          <li>Lineales</li>
+          <li>Scooters</li>
+          <li>Deportivas</li>
+          <li>Mototaxis</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="servicios" id="servicios">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <p class="etiqueta">El taller</p>
+          <h2>Servicios</h2>
+          <p>Si la moto se queda en el taller, elige el trabajo o descríbelo en el formulario.</p>
+        </div>
+        <p class="sin-resultados" id="sin-resultados" hidden>No encontramos ese servicio. Escríbenos y lo revisamos en el taller.</p>
+
+        <div class="servicios-grid">
+          <article class="tarjeta">
+            <span class="icono-servicio" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 4h8a2 2 0 0 1 2 2v14l-6-3-6 3V6a2 2 0 0 1 2-2z"/><path d="M9 9h6M9 12h4"/></svg>
+            </span>
+            <p class="tarjeta-cat">Taller</p>
+            <h3>Mantenimiento general</h3>
+            <p>Revisión periódica para detectar desgastes antes de que se conviertan en una falla.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-servicio" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3s5 6 5 10a5 5 0 0 1-10 0c0-4 5-10 5-10z"/></svg>
+            </span>
+            <p class="tarjeta-cat">Mantenimiento</p>
+            <h3>Cambio de aceite</h3>
+            <p>Cambio de aceite y control del nivel para cuidar el motor en el uso diario.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-servicio" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></svg>
+            </span>
+            <p class="tarjeta-cat">Motor</p>
+            <h3>Reparación de motor</h3>
+            <p>Cuando hay ruidos, pérdida de fuerza o el motor no responde como antes.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-servicio" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 10-14h-7l0-6z"/></svg>
+            </span>
+            <p class="tarjeta-cat">Eléctrico</p>
+            <h3>Sistema eléctrico</h3>
+            <p>Luces, arranque, batería y conexiones que fallan o se quedan a medias.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-servicio" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5"/><path d="M12 5v2M12 17v2M5 12h2M17 12h2"/></svg>
+            </span>
+            <p class="tarjeta-cat">Seguridad</p>
+            <h3>Frenos</h3>
+            <p>Pastillas, balatas, líquido y ajuste para frenar con seguridad.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-servicio" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m20 20-3.5-3.5"/></svg>
+            </span>
+            <p class="tarjeta-cat">Revisión</p>
+            <h3>Diagnóstico</h3>
+            <p>Si no sabes el origen de la falla, empezamos por identificarla.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <div class="contenedor contacto-grid">
+        <div class="contacto-intro">
+          <p class="etiqueta">Escríbenos</p>
+          <h2>Contáctanos</h2>
+          <p>
+            Cuéntanos qué le ocurre a tu moto o solicita un repuesto.
+            Tenemos dos tiendas en Orcotuna.
+          </p>
+          <p class="contacto-firma" id="marca-contacto">Reparaciones de Motos Nancy</p>
+          <ul class="datos-contacto">
+            <li>
+              <strong>Tienda Jr. Tacna</strong>
+              <span>Jr. Tacna, Orcotuna 12504</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=-11.972316,-75.306281" target="_blank" rel="noopener noreferrer">Ver en el mapa</a>
+            </li>
+            <li>
+              <strong>Tienda C1</strong>
+              <span>C1, Orcotuna 12504</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=-11.966838,-75.310684" target="_blank" rel="noopener noreferrer">Ver en el mapa</a>
+            </li>
+            <li>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/51950986100?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">950 986 100</a>
+              <a href="https://wa.me/51945326240?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">945 326 240</a>
+            </li>
+            <li>
+              <strong>Horario</strong>
+              <span>Lunes a sábado, de 8:30 a 18:00</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="formulario" id="formulario" novalidate>
+          <div class="aviso-exito" id="aviso-exito" role="status" aria-live="polite"></div>
+
+          <p class="nota-obligatorio">Todos los campos son obligatorios.</p>
+
+          <div class="rejilla">
+            <div class="field">
+              <label for="nombre">Nombre completo</label>
+              <div class="input-wrap">
+                <input class="entrada" type="text" id="nombre" name="nombre" autocomplete="name" placeholder="Ejemplo: Ana Pérez" aria-describedby="error-nombre">
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="error" id="error-nombre" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="correo">Correo electrónico</label>
+              <div class="input-wrap">
+                <input class="entrada" type="email" id="correo" name="correo" autocomplete="email" placeholder="ejemplo@correo.com" aria-describedby="error-correo">
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="error" id="error-correo" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="celular">Número de celular</label>
+              <div class="input-wrap">
+                <input class="entrada" type="text" id="celular" name="celular" inputmode="numeric" autocomplete="tel" maxlength="9" placeholder="9 dígitos" aria-describedby="error-celular">
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="error" id="error-celular" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field">
+              <label for="asunto">Asunto</label>
+              <div class="input-wrap">
+                <input class="entrada" type="text" id="asunto" name="asunto" placeholder="Ejemplo: Ruido en el motor" aria-describedby="error-asunto">
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="error" id="error-asunto" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field campo-ancho">
+              <label for="servicio">Tipo de servicio</label>
+              <div class="input-wrap">
+                <select class="entrada" id="servicio" name="servicio" aria-describedby="error-servicio">
+                  <option value="">Selecciona un servicio</option>
+                  <option value="Mantenimiento general">Mantenimiento general</option>
+                  <option value="Cambio de aceite">Cambio de aceite</option>
+                  <option value="Reparación de motor">Reparación de motor</option>
+                  <option value="Sistema eléctrico">Sistema eléctrico</option>
+                  <option value="Frenos">Frenos</option>
+                  <option value="Diagnóstico">Diagnóstico</option>
+                  <option value="Otro">Otro</option>
+                </select>
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="error" id="error-servicio" role="alert" aria-live="polite"></p>
+            </div>
+
+            <div class="field campo-ancho">
+              <div class="label-row">
+                <label for="mensaje">Mensaje</label>
+                <span class="contador" id="contador-mensaje">0 caracteres (mínimo 10)</span>
+              </div>
+              <div class="input-wrap">
+                <textarea class="entrada" id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué necesita tu moto" aria-describedby="error-mensaje contador-mensaje"></textarea>
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="error" id="error-mensaje" role="alert" aria-live="polite"></p>
+            </div>
+
+            <fieldset class="field campo-ancho captcha-fieldset" id="field-captcha">
+              <legend>Verificación</legend>
+              <p class="captcha-ayuda">Escribe el código tal como aparece en el recuadro.</p>
+              <div class="captcha-controles">
+                <div class="captcha-visual" id="captcha-visual" aria-hidden="true"></div>
+                <button class="btn btn-secundario" id="btn-nuevo-captcha" type="button">Generar otro código</button>
+              </div>
+              <label for="captcha">Escribe el código CAPTCHA</label>
+              <div class="input-wrap">
+                <input class="entrada" type="text" id="captcha" name="captcha" autocomplete="off" spellcheck="false" maxlength="6" placeholder="Código de la imagen" aria-describedby="feedback-captcha">
+                <span class="status-icon" aria-hidden="true"></span>
+              </div>
+              <p class="feedback" id="feedback-captcha" role="alert" aria-live="polite"></p>
+            </fieldset>
+          </div>
+
+          <div class="envio">
+            <p class="estado-formulario" id="estado-formulario">Completa y corrige los campos para enviar tu mensaje.</p>
+            <button class="btn btn-enviar" id="btn-enviar" type="submit" aria-disabled="true">Enviar mensaje</button>
+          </div>
+
+          <noscript>
+            <p class="noscript">Activa JavaScript en tu navegador para validar el formulario y generar el CAPTCHA.</p>
+          </noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-grid">
+      <div>
+        <p class="pie-marca">Reparaciones de Motos Nancy</p>
+        <p>Repuestos y taller en Orcotuna. Lunes a sábado, de 8:30 a 18:00.</p>
+      </div>
+      <div>
+        <p class="pie-titulo">WhatsApp</p>
+        <a href="https://wa.me/51950986100?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">950 986 100</a>
+        <a href="https://wa.me/51945326240?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer">945 326 240</a>
+      </div>
+      <div>
+        <p class="pie-titulo">Tiendas</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=-11.972316,-75.306281" target="_blank" rel="noopener noreferrer">Jr. Tacna, Orcotuna</a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=-11.966838,-75.310684" target="_blank" rel="noopener noreferrer">C1, Orcotuna</a>
+      </div>
+      <div>
+        <p class="pie-titulo">¿No está en el catálogo?</p>
+        <a href="#contacto" data-scroll>Escríbenos</a>
+        <a href="#foto" data-scroll>Manda la foto</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="pedido" id="pedido" aria-labelledby="pedido-titulo">
+    <form method="dialog" class="pedido-caja">
+      <div class="pedido-cabeza">
+        <h2 id="pedido-titulo">Tu pedido</h2>
+        <button class="pedido-cerrar" type="submit" aria-label="Cerrar pedido">×</button>
+      </div>
+      <p class="pedido-nota">Esto no se cobra en la página. Al enviarlo, WhatsApp abre el chat y en la tienda te confirman precio y stock.</p>
+      <div id="pedido-lista"></div>
+      <p class="pedido-vacio" id="pedido-vacio">Todavía no agregas repuestos.</p>
+      <div class="pedido-acciones">
+        <a class="btn btn-whatsapp" id="pedido-wa-1" href="https://wa.me/51950986100" target="_blank" rel="noopener noreferrer">Enviar al 950 986 100</a>
+        <a class="btn btn-borde" id="pedido-wa-2" href="https://wa.me/51945326240" target="_blank" rel="noopener noreferrer">Enviar al 945 326 240</a>
+        <button class="btn btn-borde" id="pedido-vaciar" type="button">Vaciar pedido</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="detalle" id="detalle" aria-labelledby="detalle-titulo">
+    <form method="dialog" class="detalle-caja">
+      <button class="pedido-cerrar" type="submit" aria-label="Cerrar detalle">×</button>
+      <div class="detalle-cuerpo">
+        <img class="detalle-foto" id="detalle-foto" alt="" hidden>
+        <p class="tarjeta-cat" id="detalle-cat"></p>
+        <h2 id="detalle-titulo"></h2>
+        <p class="detalle-texto" id="detalle-texto"></p>
+        <p class="producto-precio">Consultar precio</p>
+        <p class="detalle-nota">El precio se confirma en tienda o por WhatsApp, según el modelo de tu moto.</p>
+      </div>
+      <div class="detalle-acciones">
+        <button class="btn btn-rojo" id="detalle-agregar" type="button">Agregar al pedido</button>
+        <a class="btn btn-whatsapp" id="detalle-wa" href="https://wa.me/51950986100" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/></svg>
+          WhatsApp 950 986 100
+        </a>
+        <a class="btn btn-whatsapp" id="detalle-wa-2" href="https://wa.me/51945326240" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/></svg>
+          WhatsApp 945 326 240
+        </a>
+      </div>
+    </form>
+  </dialog>
+
+  <a class="whatsapp-flotante" href="https://wa.me/51950986100?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20moto." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp al 950 986 100">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.7-1.2A9 9 0 1 0 12 3z"/></svg>
+  </a>
+
+  <dialog class="admin-login" id="admin-login" aria-labelledby="admin-login-titulo">
+    <form class="pedido-caja admin-caja" id="form-admin-login">
+      <div class="pedido-cabeza">
+        <h2 id="admin-login-titulo">Administrador</h2>
+        <button class="pedido-cerrar" id="admin-login-cerrar" type="button" aria-label="Cerrar">×</button>
+      </div>
+      <p class="admin-ayuda" id="admin-login-ayuda"></p>
+      <label for="admin-usuario">Usuario</label>
+      <input class="admin-entrada" id="admin-usuario" type="email" autocomplete="off">
+      <label for="admin-clave">Clave</label>
+      <input class="admin-entrada" id="admin-clave" type="password" autocomplete="current-password">
+      <p class="admin-aviso" id="admin-login-error"></p>
+      <button class="btn btn-rojo" id="admin-login-enviar" type="submit">Entrar</button>
+    </form>
+  </dialog>
+
+  <dialog class="admin-panel" id="admin-panel" aria-labelledby="admin-panel-titulo">
+    <div class="admin-caja admin-panel-caja">
+      <div class="admin-cabeza">
+        <div>
+          <p class="etiqueta">Administrador</p>
+          <h2 id="admin-panel-titulo">Catálogo</h2>
+          <p class="admin-ayuda" id="admin-resumen"></p>
+        </div>
+        <div class="admin-cabeza-acciones">
+          <button class="btn btn-borde" id="admin-salir" type="button">Cerrar sesión</button>
+          <button class="pedido-cerrar" id="admin-panel-cerrar" type="button" aria-label="Cerrar">×</button>
+        </div>
+      </div>
+      <div class="admin-rejilla">
+        <section class="admin-editor">
+          <h3 id="admin-form-titulo">Nuevo producto</h3>
+          <form id="form-admin-producto">
+            <label for="admin-nombre">Nombre</label>
+            <input class="admin-entrada" id="admin-nombre" type="text" maxlength="80" placeholder="Ejemplo: Cadena 428">
+            <label for="admin-cat">Categoría</label>
+            <select class="admin-entrada" id="admin-cat">
+              <option value="">Elige una categoría</option>
+              <option>Repuestos</option>
+              <option>Lubricantes</option>
+              <option>Accesorios</option>
+              <option>Indumentaria</option>
+              <option>Taller</option>
+            </select>
+            <label for="admin-desc">Descripción</label>
+            <textarea class="admin-entrada" id="admin-desc" rows="4" maxlength="280" placeholder="Qué debe saber el cliente antes de pedirlo"></textarea>
+            <label class="admin-check">
+              <input id="admin-destacado" type="checkbox">
+              Mostrar en destacados
+            </label>
+            <label class="admin-foto-zona" for="admin-foto">
+              <img class="admin-preview" id="admin-preview" alt="" hidden>
+              <span id="admin-foto-texto">Toca para subir la foto del producto</span>
+              <input id="admin-foto" type="file" accept="image/*">
+            </label>
+            <p class="admin-aviso" id="admin-producto-error"></p>
+            <div class="admin-form-acciones">
+              <button class="btn btn-rojo" type="submit">Guardar producto</button>
+              <button class="btn btn-borde" id="admin-cancelar" type="button" hidden>Cancelar</button>
+            </div>
+          </form>
+        </section>
+        <section class="admin-catalogo-panel">
+          <h3 id="admin-lista-titulo">Productos publicados</h3>
+          <div class="admin-grid" id="admin-lista"></div>
+          <div id="admin-ocultos"></div>
+        </section>
+      </div>
+    </div>
+    <div class="admin-eliminar" id="admin-eliminar" hidden>
+      <div class="admin-eliminar-caja">
+        <h3>Eliminar producto</h3>
+        <p id="admin-eliminar-texto"></p>
+        <div class="admin-form-acciones">
+          <button class="btn btn-rojo" id="admin-eliminar-si" type="button">Sí, eliminar</button>
+          <button class="btn btn-borde" id="admin-eliminar-no" type="button">Cancelar</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=vercel1"></script>
+</body>
+</html>
